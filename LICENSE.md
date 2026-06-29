@@ -1,4 +1,4 @@
-# 
+# Natif new coin sniper bot flux de travail pour Mac OS | Turbo new coin sniper bot flux de travail pour PC Windows. Avec calcul des profits et balayage des pools de liquidité — optimisé pour des performances maximales sur chaque plateforme.
 
 
 
